@@ -1,0 +1,1 @@
+This project has currently only been made and dested using a breadboard and wires to connect all the components. Plans for the project include creating a PCB to clean up the wiring and make the design more compact.
